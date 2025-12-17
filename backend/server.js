@@ -9,6 +9,7 @@ app.use(cors());
 app.use(express.json());
 
 try {
+    //812849c4-0709-4222-88ab-2b6680295f4f    kwvqxdxn
     await mongoose.connect("mongodb+srv://kapilsaini0125:SK0imtnncsqV6Qdr@cluster0.9uirnqe.mongodb.net/notes_db?retryWrites=true&w=majority&appName=Cluster0");
     console.log('Database has connected');
 } catch (error) {
@@ -21,7 +22,7 @@ const AccountSchema = new mongoose.Schema({
 });
 const Account= mongoose.model('Account', AccountSchema);
 
-app.post('/signup', async (req, res) =>{
+app.post('/signin', async (req, res) =>{
     console.log('hello from backend');
     const {e, p}= req.body;
     console.log(e, p);

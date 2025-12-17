@@ -1,10 +1,10 @@
 import React from 'react'
+import {useNavigate} from 'react-router-dom'
 
 const Dashboard = () => {
+  const navigate = useNavigate();
 
-    
   return (
-    
     <div id="app-page">
         <div className="main-content">
           <div className="profile-card">
@@ -26,9 +26,10 @@ const Dashboard = () => {
                 <div>Profile Score</div>
               </div>
             </div>
-
             <div className="action-buttons">
-              <button className="btn btn-primary">
+              <button className="btn btn-primary" onClick = {() => {
+                navigate('/edit');
+              }}>
                 <i className="fas fa-edit"></i>Edit Profile
               </button>
             </div>
@@ -65,7 +66,6 @@ const Dashboard = () => {
               </div>
             </div>
 
-            
             <div className="user-card">
               <img 
                 src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/19327b22-4b75-4781-bc83-e2acd83606a8.png" 

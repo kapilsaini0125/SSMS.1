@@ -86,7 +86,6 @@ const MainPage = () => {
             
           </div>
         </div>
-
         <div className="features-section">
           <div className="feature-card">
             <div className="feature-icon">

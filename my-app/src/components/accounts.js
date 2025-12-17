@@ -10,34 +10,20 @@ const Accounts = () => {
   const handleLoginSubmit = async (e) => {
       e.preventDefault();
       if (email && password) {
+        
         console.log("on login");
-        const result= await axios.get('http://localhost:5000/signin', {
-          params: {
-              e: email,
-              p: password
-          }
-        });
-        if(result.data){
-        alert(`Welcome To ConnectHeart`);
         navigate('/dashboard');
-        }
-        else{
-          alert(`wrong Email or Password`);
-        }
       }
     };
-    
     const showSignup = async () => {
       const result= await axios.post('http://localhost:5000/signup', {
         e: email,
         p: password
       });
-  
       if(result){
-       
+      
       }
     };
-  
     const changePassword = async () => {
       console.log("changing password");
       const result= await axios.put('http://localhost:5000/changepassword', {})
@@ -113,7 +99,6 @@ const Accounts = () => {
           </div>
         </div>
       </div>
-
   )
 }
 

@@ -5,6 +5,7 @@ import {BrowserRouter, Routes, Route} from 'react-router-dom';
 import Accounts from './components/accounts';
 import Handel from './components/handelpassword';
 import Dashboard from './components/dashboard';
+import Edit from './components/edit';
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Route path='/account' element={<Accounts/>}/>
         <Route path='/changepassword' element={<Handel/>}/>
         <Route path='/dashboard' element={<Dashboard/>}/>
+        <Route path='/edit' element={<Edit/>}/>
       </Routes>
     </BrowserRouter>
   );
